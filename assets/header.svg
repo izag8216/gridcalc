@@ -1,70 +1,206 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#1e293b"/>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#818cf8"/>
+    <linearGradient id="cyanGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
     </linearGradient>
-    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#c084fc"/>
-      <stop offset="100%" stop-color="#f472b6"/>
+    <linearGradient id="violetGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
     </linearGradient>
+    <linearGradient id="pinkGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="emeraldGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="codeGlow">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
 
   <!-- Background -->
-  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#bgGrad)"/>
+  <rect width="1200" height="340" fill="#0b1120" opacity="0.5"/>
 
-  <!-- Grid lines (12 columns) -->
-  <g stroke="#334155" stroke-width="1">
-    <!-- Vertical column lines with gutters -->
-    <line x1="100" y1="60" x2="100" y2="240"/>
-    <line x1="185" y1="60" x2="185" y2="240"/>
-    <line x1="270" y1="60" x2="270" y2="240"/>
-    <line x1="355" y1="60" x2="355" y2="240"/>
-    <line x1="440" y1="60" x2="440" y2="240"/>
-    <line x1="525" y1="60" x2="525" y2="240"/>
-    <line x1="610" y1="60" x2="610" y2="240"/>
-    <line x1="695" y1="60" x2="695" y2="240"/>
-    <line x1="780" y1="60" x2="780" y2="240"/>
-    <line x1="865" y1="60" x2="865" y2="240"/>
-    <line x1="950" y1="60" x2="950" y2="240"/>
-    <line x1="1035" y1="60" x2="1035" y2="240"/>
-    <line x1="1120" y1="60" x2="1120" y2="240"/>
+  <!-- Subtle dot grid pattern -->
+  <g fill="#1e293b" opacity="0.5">
+    <circle cx="50" cy="40" r="1.2"/>
+    <circle cx="80" cy="40" r="1.2"/>
+    <circle cx="110" cy="40" r="1.2"/>
+    <circle cx="140" cy="40" r="1.2"/>
+    <circle cx="170" cy="40" r="1.2"/>
+    <circle cx="200" cy="40" r="1.2"/>
+    <circle cx="230" cy="40" r="1.2"/>
+    <circle cx="260" cy="40" r="1.2"/>
+    <circle cx="290" cy="40" r="1.2"/>
+    <circle cx="320" cy="40" r="1.2"/>
+    <circle cx="350" cy="40" r="1.2"/>
+    <circle cx="380" cy="40" r="1.2"/>
+    <circle cx="410" cy="40" r="1.2"/>
+    <circle cx="440" cy="40" r="1.2"/>
+    <circle cx="470" cy="40" r="1.2"/>
+    <circle cx="500" cy="40" r="1.2"/>
+    <circle cx="530" cy="40" r="1.2"/>
+    <circle cx="560" cy="40" r="1.2"/>
+    <circle cx="590" cy="40" r="1.2"/>
+    <circle cx="620" cy="40" r="1.2"/>
+    <circle cx="650" cy="40" r="1.2"/>
+    <circle cx="680" cy="40" r="1.2"/>
+    <circle cx="710" cy="40" r="1.2"/>
+    <circle cx="740" cy="40" r="1.2"/>
+    <circle cx="770" cy="40" r="1.2"/>
+    <circle cx="800" cy="40" r="1.2"/>
+    <circle cx="830" cy="40" r="1.2"/>
+    <circle cx="860" cy="40" r="1.2"/>
+    <circle cx="890" cy="40" r="1.2"/>
+    <circle cx="920" cy="40" r="1.2"/>
+    <circle cx="950" cy="40" r="1.2"/>
+    <circle cx="980" cy="40" r="1.2"/>
+    <circle cx="1010" cy="40" r="1.2"/>
+    <circle cx="1040" cy="40" r="1.2"/>
+    <circle cx="1070" cy="40" r="1.2"/>
+    <circle cx="1100" cy="40" r="1.2"/>
+    <circle cx="1130" cy="40" r="1.2"/>
+    <circle cx="1160" cy="40" r="1.2"/>
+  </g>
+  <g fill="#1e293b" opacity="0.5">
+    <circle cx="50" cy="70" r="1.2"/><circle cx="80" cy="70" r="1.2"/><circle cx="110" cy="70" r="1.2"/><circle cx="140" cy="70" r="1.2"/><circle cx="170" cy="70" r="1.2"/><circle cx="200" cy="70" r="1.2"/><circle cx="230" cy="70" r="1.2"/><circle cx="260" cy="70" r="1.2"/><circle cx="290" cy="70" r="1.2"/><circle cx="320" cy="70" r="1.2"/><circle cx="350" cy="70" r="1.2"/><circle cx="380" cy="70" r="1.2"/><circle cx="410" cy="70" r="1.2"/><circle cx="440" cy="70" r="1.2"/><circle cx="470" cy="70" r="1.2"/><circle cx="500" cy="70" r="1.2"/><circle cx="530" cy="70" r="1.2"/><circle cx="560" cy="70" r="1.2"/><circle cx="590" cy="70" r="1.2"/><circle cx="620" cy="70" r="1.2"/><circle cx="650" cy="70" r="1.2"/><circle cx="680" cy="70" r="1.2"/><circle cx="710" cy="70" r="1.2"/><circle cx="740" cy="70" r="1.2"/><circle cx="770" cy="70" r="1.2"/><circle cx="800" cy="70" r="1.2"/><circle cx="830" cy="70" r="1.2"/><circle cx="860" cy="70" r="1.2"/><circle cx="890" cy="70" r="1.2"/><circle cx="920" cy="70" r="1.2"/><circle cx="950" cy="70" r="1.2"/><circle cx="980" cy="70" r="1.2"/><circle cx="1010" cy="70" r="1.2"/><circle cx="1040" cy="70" r="1.2"/><circle cx="1070" cy="70" r="1.2"/><circle cx="1100" cy="70" r="1.2"/><circle cx="1130" cy="70" r="1.2"/><circle cx="1160" cy="70" r="1.2"/>
+  </g>
+  <g fill="#1e293b" opacity="0.5">
+    <circle cx="50" cy="100" r="1.2"/><circle cx="80" cy="100" r="1.2"/><circle cx="110" cy="100" r="1.2"/><circle cx="140" cy="100" r="1.2"/><circle cx="170" cy="100" r="1.2"/><circle cx="200" cy="100" r="1.2"/><circle cx="230" cy="100" r="1.2"/><circle cx="260" cy="100" r="1.2"/><circle cx="290" cy="100" r="1.2"/><circle cx="320" cy="100" r="1.2"/><circle cx="350" cy="100" r="1.2"/><circle cx="380" cy="100" r="1.2"/><circle cx="410" cy="100" r="1.2"/><circle cx="440" cy="100" r="1.2"/><circle cx="470" cy="100" r="1.2"/><circle cx="500" cy="100" r="1.2"/><circle cx="530" cy="100" r="1.2"/><circle cx="560" cy="100" r="1.2"/><circle cx="590" cy="100" r="1.2"/><circle cx="620" cy="100" r="1.2"/><circle cx="650" cy="100" r="1.2"/><circle cx="680" cy="100" r="1.2"/><circle cx="710" cy="100" r="1.2"/><circle cx="740" cy="100" r="1.2"/><circle cx="770" cy="100" r="1.2"/><circle cx="800" cy="100" r="1.2"/><circle cx="830" cy="100" r="1.2"/><circle cx="860" cy="100" r="1.2"/><circle cx="890" cy="100" r="1.2"/><circle cx="920" cy="100" r="1.2"/><circle cx="950" cy="100" r="1.2"/><circle cx="980" cy="100" r="1.2"/><circle cx="1010" cy="100" r="1.2"/><circle cx="1040" cy="100" r="1.2"/><circle cx="1070" cy="100" r="1.2"/><circle cx="1100" cy="100" r="1.2"/><circle cx="1130" cy="100" r="1.2"/><circle cx="1160" cy="100" r="1.2"/>
+  </g>
+  <g fill="#1e293b" opacity="0.5">
+    <circle cx="50" cy="130" r="1.2"/><circle cx="80" cy="130" r="1.2"/><circle cx="110" cy="130" r="1.2"/><circle cx="140" cy="130" r="1.2"/><circle cx="170" cy="130" r="1.2"/><circle cx="200" cy="130" r="1.2"/><circle cx="230" cy="130" r="1.2"/><circle cx="260" cy="130" r="1.2"/><circle cx="290" cy="130" r="1.2"/><circle cx="320" cy="130" r="1.2"/><circle cx="350" cy="130" r="1.2"/><circle cx="380" cy="130" r="1.2"/><circle cx="410" cy="130" r="1.2"/><circle cx="440" cy="130" r="1.2"/><circle cx="470" cy="130" r="1.2"/><circle cx="500" cy="130" r="1.2"/><circle cx="530" cy="130" r="1.2"/><circle cx="560" cy="130" r="1.2"/><circle cx="590" cy="130" r="1.2"/><circle cx="620" cy="130" r="1.2"/><circle cx="650" cy="130" r="1.2"/><circle cx="680" cy="130" r="1.2"/><circle cx="710" cy="130" r="1.2"/><circle cx="740" cy="130" r="1.2"/><circle cx="770" cy="130" r="1.2"/><circle cx="800" cy="130" r="1.2"/><circle cx="830" cy="130" r="1.2"/><circle cx="860" cy="130" r="1.2"/><circle cx="890" cy="130" r="1.2"/><circle cx="920" cy="130" r="1.2"/><circle cx="950" cy="130" r="1.2"/><circle cx="980" cy="130" r="1.2"/><circle cx="1010" cy="130" r="1.2"/><circle cx="1040" cy="130" r="1.2"/><circle cx="1070" cy="130" r="1.2"/><circle cx="1100" cy="130" r="1.2"/><circle cx="1130" cy="130" r="1.2"/><circle cx="1160" cy="130" r="1.2"/>
+  </g>
+  <g fill="#1e293b" opacity="0.5">
+    <circle cx="50" cy="160" r="1.2"/><circle cx="80" cy="160" r="1.2"/><circle cx="110" cy="160" r="1.2"/><circle cx="140" cy="160" r="1.2"/><circle cx="170" cy="160" r="1.2"/><circle cx="200" cy="160" r="1.2"/><circle cx="230" cy="160" r="1.2"/><circle cx="260" cy="160" r="1.2"/><circle cx="290" cy="160" r="1.2"/><circle cx="320" cy="160" r="1.2"/><circle cx="350" cy="160" r="1.2"/><circle cx="380" cy="160" r="1.2"/><circle cx="410" cy="160" r="1.2"/><circle cx="440" cy="160" r="1.2"/><circle cx="470" cy="160" r="1.2"/><circle cx="500" cy="160" r="1.2"/><circle cx="530" cy="160" r="1.2"/><circle cx="560" cy="160" r="1.2"/><circle cx="590" cy="160" r="1.2"/><circle cx="620" cy="160" r="1.2"/><circle cx="650" cy="160" r="1.2"/><circle cx="680" cy="160" r="1.2"/><circle cx="710" cy="160" r="1.2"/><circle cx="740" cy="160" r="1.2"/><circle cx="770" cy="160" r="1.2"/><circle cx="800" cy="160" r="1.2"/><circle cx="830" cy="160" r="1.2"/><circle cx="860" cy="160" r="1.2"/><circle cx="890" cy="160" r="1.2"/><circle cx="920" cy="160" r="1.2"/><circle cx="950" cy="160" r="1.2"/><circle cx="980" cy="160" r="1.2"/><circle cx="1010" cy="160" r="1.2"/><circle cx="1040" cy="160" r="1.2"/><circle cx="1070" cy="160" r="1.2"/><circle cx="1100" cy="160" r="1.2"/><circle cx="1130" cy="160" r="1.2"/><circle cx="1160" cy="160" r="1.2"/>
+  </g>
+  <g fill="#1e293b" opacity="0.5">
+    <circle cx="50" cy="190" r="1.2"/><circle cx="80" cy="190" r="1.2"/><circle cx="110" cy="190" r="1.2"/><circle cx="140" cy="190" r="1.2"/><circle cx="170" cy="190" r="1.2"/><circle cx="200" cy="190" r="1.2"/><circle cx="230" cy="190" r="1.2"/><circle cx="260" cy="190" r="1.2"/><circle cx="290" cy="190" r="1.2"/><circle cx="320" cy="190" r="1.2"/><circle cx="350" cy="190" r="1.2"/><circle cx="380" cy="190" r="1.2"/><circle cx="410" cy="190" r="1.2"/><circle cx="440" cy="190" r="1.2"/><circle cx="470" cy="190" r="1.2"/><circle cx="500" cy="190" r="1.2"/><circle cx="530" cy="190" r="1.2"/><circle cx="560" cy="190" r="1.2"/><circle cx="590" cy="190" r="1.2"/><circle cx="620" cy="190" r="1.2"/><circle cx="650" cy="190" r="1.2"/><circle cx="680" cy="190" r="1.2"/><circle cx="710" cy="190" r="1.2"/><circle cx="740" cy="190" r="1.2"/><circle cx="770" cy="190" r="1.2"/><circle cx="800" cy="190" r="1.2"/><circle cx="830" cy="190" r="1.2"/><circle cx="860" cy="190" r="1.2"/><circle cx="890" cy="190" r="1.2"/><circle cx="920" cy="190" r="1.2"/><circle cx="950" cy="190" r="1.2"/><circle cx="980" cy="190" r="1.2"/><circle cx="1010" cy="190" r="1.2"/><circle cx="1040" cy="190" r="1.2"/><circle cx="1070" cy="190" r="1.2"/><circle cx="1100" cy="190" r="1.2"/><circle cx="1130" cy="190" r="1.2"/><circle cx="1160" cy="190" r="1.2"/>
+  </g>
+  <g fill="#1e293b" opacity="0.5">
+    <circle cx="50" cy="220" r="1.2"/><circle cx="80" cy="220" r="1.2"/><circle cx="110" cy="220" r="1.2"/><circle cx="140" cy="220" r="1.2"/><circle cx="170" cy="220" r="1.2"/><circle cx="200" cy="220" r="1.2"/><circle cx="230" cy="220" r="1.2"/><circle cx="260" cy="220" r="1.2"/><circle cx="290" cy="220" r="1.2"/><circle cx="320" cy="220" r="1.2"/><circle cx="350" cy="220" r="1.2"/><circle cx="380" cy="220" r="1.2"/><circle cx="410" cy="220" r="1.2"/><circle cx="440" cy="220" r="1.2"/><circle cx="470" cy="220" r="1.2"/><circle cx="500" cy="220" r="1.2"/><circle cx="530" cy="220" r="1.2"/><circle cx="560" cy="220" r="1.2"/><circle cx="590" cy="220" r="1.2"/><circle cx="620" cy="220" r="1.2"/><circle cx="650" cy="220" r="1.2"/><circle cx="680" cy="220" r="1.2"/><circle cx="710" cy="220" r="1.2"/><circle cx="740" cy="220" r="1.2"/><circle cx="770" cy="220" r="1.2"/><circle cx="800" cy="220" r="1.2"/><circle cx="830" cy="220" r="1.2"/><circle cx="860" cy="220" r="1.2"/><circle cx="890" cy="220" r="1.2"/><circle cx="920" cy="220" r="1.2"/><circle cx="950" cy="220" r="1.2"/><circle cx="980" cy="220" r="1.2"/><circle cx="1010" cy="220" r="1.2"/><circle cx="1040" cy="220" r="1.2"/><circle cx="1070" cy="220" r="1.2"/><circle cx="1100" cy="220" r="1.2"/><circle cx="1130" cy="220" r="1.2"/><circle cx="1160" cy="220" r="1.2"/>
+  </g>
+  <g fill="#1e293b" opacity="0.5">
+    <circle cx="50" cy="250" r="1.2"/><circle cx="80" cy="250" r="1.2"/><circle cx="110" cy="250" r="1.2"/><circle cx="140" cy="250" r="1.2"/><circle cx="170" cy="250" r="1.2"/><circle cx="200" cy="250" r="1.2"/><circle cx="230" cy="250" r="1.2"/><circle cx="260" cy="250" r="1.2"/><circle cx="290" cy="250" r="1.2"/><circle cx="320" cy="250" r="1.2"/><circle cx="350" cy="250" r="1.2"/><circle cx="380" cy="250" r="1.2"/><circle cx="410" cy="250" r="1.2"/><circle cx="440" cy="250" r="1.2"/><circle cx="470" cy="250" r="1.2"/><circle cx="500" cy="250" r="1.2"/><circle cx="530" cy="250" r="1.2"/><circle cx="560" cy="250" r="1.2"/><circle cx="590" cy="250" r="1.2"/><circle cx="620" cy="250" r="1.2"/><circle cx="650" cy="250" r="1.2"/><circle cx="680" cy="250" r="1.2"/><circle cx="710" cy="250" r="1.2"/><circle cx="740" cy="250" r="1.2"/><circle cx="770" cy="250" r="1.2"/><circle cx="800" cy="250" r="1.2"/><circle cx="830" cy="250" r="1.2"/><circle cx="860" cy="250" r="1.2"/><circle cx="890" cy="250" r="1.2"/><circle cx="920" cy="250" r="1.2"/><circle cx="950" cy="250" r="1.2"/><circle cx="980" cy="250" r="1.2"/><circle cx="1010" cy="250" r="1.2"/><circle cx="1040" cy="250" r="1.2"/><circle cx="1070" cy="250" r="1.2"/><circle cx="1100" cy="250" r="1.2"/><circle cx="1130" cy="250" r="1.2"/><circle cx="1160" cy="250" r="1.2"/>
+  </g>
+  <g fill="#1e293b" opacity="0.5">
+    <circle cx="50" cy="280" r="1.2"/><circle cx="80" cy="280" r="1.2"/><circle cx="110" cy="280" r="1.2"/><circle cx="140" cy="280" r="1.2"/><circle cx="170" cy="280" r="1.2"/><circle cx="200" cy="280" r="1.2"/><circle cx="230" cy="280" r="1.2"/><circle cx="260" cy="280" r="1.2"/><circle cx="290" cy="280" r="1.2"/><circle cx="320" cy="280" r="1.2"/><circle cx="350" cy="280" r="1.2"/><circle cx="380" cy="280" r="1.2"/><circle cx="410" cy="280" r="1.2"/><circle cx="440" cy="280" r="1.2"/><circle cx="470" cy="280" r="1.2"/><circle cx="500" cy="280" r="1.2"/><circle cx="530" cy="280" r="1.2"/><circle cx="560" cy="280" r="1.2"/><circle cx="590" cy="280" r="1.2"/><circle cx="620" cy="280" r="1.2"/><circle cx="650" cy="280" r="1.2"/><circle cx="680" cy="280" r="1.2"/><circle cx="710" cy="280" r="1.2"/><circle cx="740" cy="280" r="1.2"/><circle cx="770" cy="280" r="1.2"/><circle cx="800" cy="280" r="1.2"/><circle cx="830" cy="280" r="1.2"/><circle cx="860" cy="280" r="1.2"/><circle cx="890" cy="280" r="1.2"/><circle cx="920" cy="280" r="1.2"/><circle cx="950" cy="280" r="1.2"/><circle cx="980" cy="280" r="1.2"/><circle cx="1010" cy="280" r="1.2"/><circle cx="1040" cy="280" r="1.2"/><circle cx="1070" cy="280" r="1.2"/><circle cx="1100" cy="280" r="1.2"/><circle cx="1130" cy="280" r="1.2"/><circle cx="1160" cy="280" r="1.2"/>
+  </g>
 
+  <!-- Grid system visualization -->
+  <!-- 12-column grid frame -->
+  <g stroke="#1e293b" stroke-width="1">
+    <!-- Vertical lines for 12 columns -->
+    <line x1="80" y1="55" x2="80" y2="280"/>
+    <line x1="155" y1="55" x2="155" y2="280"/>
+    <line x1="230" y1="55" x2="230" y2="280"/>
+    <line x1="305" y1="55" x2="305" y2="280"/>
+    <line x1="380" y1="55" x2="380" y2="280"/>
+    <line x1="455" y1="55" x2="455" y2="280"/>
+    <line x1="530" y1="55" x2="530" y2="280"/>
+    <line x1="605" y1="55" x2="605" y2="280"/>
+    <line x1="680" y1="55" x2="680" y2="280"/>
+    <line x1="755" y1="55" x2="755" y2="280"/>
+    <line x1="830" y1="55" x2="830" y2="280"/>
+    <line x1="905" y1="55" x2="905" y2="280"/>
+    <line x1="980" y1="55" x2="980" y2="280"/>
     <!-- Horizontal frame -->
-    <line x1="100" y1="60" x2="1120" y2="60"/>
-    <line x1="100" y1="240" x2="1120" y2="240"/>
+    <line x1="80" y1="55" x2="980" y2="55" stroke="#334155" stroke-width="1.5"/>
+    <line x1="80" y1="280" x2="980" y2="280" stroke="#334155" stroke-width="1.5"/>
   </g>
 
-  <!-- Highlighted cells spanning multiple columns -->
-  <!-- Cell 1: columns 2-3 -->
-  <rect x="189" y="64" width="77" height="172" rx="4" fill="url(#accent)" opacity="0.9"/>
-  <!-- Cell 2: columns 5-7 -->
-  <rect x="359" y="64" width="161" height="172" rx="4" fill="url(#accent2)" opacity="0.85"/>
-  <!-- Cell 3: columns 9-10 -->
-  <rect x="869" y="64" width="77" height="172" rx="4" fill="url(#accent)" opacity="0.7"/>
+  <!-- CSS Grid cells with varying spans -->
+  <!-- Row 1 -->
+  <rect x="83" y="58" width="141" height="68" rx="5" fill="url(#cyanGlow)" opacity="0.88" filter="url(#softGlow)"/>
+  <rect x="233" y="58" width="211" height="68" rx="5" fill="url(#violetGlow)" opacity="0.82" filter="url(#softGlow)"/>
+  <rect x="458" y="58" width="141" height="68" rx="5" fill="url(#pinkGlow)" opacity="0.75" filter="url(#softGlow)"/>
+  <rect x="608" y="58" width="211" height="68" rx="5" fill="url(#emeraldGlow)" opacity="0.70" filter="url(#softGlow)"/>
+  <rect x="833" y="58" width="141" height="68" rx="5" fill="url(#cyanGlow)" opacity="0.85" filter="url(#softGlow)"/>
 
-  <!-- Breakpoint markers (small triangles at bottom) -->
-  <g fill="#94a3b8">
-    <polygon points="270,250 275,260 265,260"/>
-    <polygon points="525,250 530,260 520,260"/>
-    <polygon points="780,250 785,260 775,260"/>
-    <polygon points="1035,250 1040,260 1030,260"/>
+  <!-- Row 2 -->
+  <rect x="83" y="131" width="281" height="68" rx="5" fill="url(#emeraldGlow)" opacity="0.60" filter="url(#softGlow)"/>
+  <rect x="383" y="131" width="361" height="68" rx="5" fill="url(#cyanGlow)" opacity="0.55" filter="url(#softGlow)"/>
+  <rect x="758" y="131" width="211" height="68" rx="5" fill="url(#violetGlow)" opacity="0.50" filter="url(#softGlow)"/>
+
+  <!-- Row 3 -->
+  <rect x="83" y="204" width="141" height="68" rx="5" fill="url(#pinkGlow)" opacity="0.45" filter="url(#softGlow)"/>
+  <rect x="233" y="204" width="361" height="68" rx="5" fill="url(#violetGlow)" opacity="0.40" filter="url(#softGlow)"/>
+  <rect x="608" y="204" width="141" height="68" rx="5" fill="url(#emeraldGlow)" opacity="0.35" filter="url(#softGlow)"/>
+  <rect x="758" y="204" width="211" height="68" rx="5" fill="url(#cyanGlow)" opacity="0.30" filter="url(#softGlow)"/>
+
+  <!-- Gutter labels (small white dashes) -->
+  <g stroke="#ffffff" stroke-width="1.5" opacity="0.6">
+    <line x1="157" y1="91" x2="167" y2="91"/><line x1="157" y1="94" x2="167" y2="94"/>
+    <line x1="232" y1="91" x2="242" y2="91"/><line x1="232" y1="94" x2="242" y2="94"/>
+    <line x1="457" y1="91" x2="467" y2="91"/><line x1="457" y1="94" x2="467" y2="94"/>
+    <line x1="607" y1="91" x2="617" y2="91"/><line x1="607" y1="94" x2="617" y2="94"/>
+    <line x1="832" y1="91" x2="842" y2="91"/><line x1="832" y1="94" x2="842" y2="94"/>
   </g>
 
-  <!-- Breakpoint labels as paths (no system font dependency) -->
-  <!-- Simplified dot patterns representing sm, md, lg, xl -->
-  <g fill="#64748b">
-    <circle cx="270" cy="272" r="3"/>
-    <circle cx="525" cy="272" r="3"/>
-    <circle cx="780" cy="272" r="3"/>
-    <circle cx="1035" cy="272" r="3"/>
+  <!-- Flexbox indicators (flex-direction arrows) -->
+  <g stroke="#22d3ee" stroke-width="1.5" opacity="0.35">
+    <line x1="90" y1="175" x2="355" y2="175"/>
+    <polygon points="355,172 363,175 355,178" fill="#22d3ee"/>
+    <line x1="395" y1="175" x2="730" y2="175"/>
+    <polygon points="730,172 738,175 730,178" fill="#22d3ee"/>
+    <line x1="770" y1="175" x2="955" y2="175"/>
+    <polygon points="955,172 963,175 955,178" fill="#22d3ee"/>
   </g>
 
-  <!-- Decorative bottom wave -->
-  <path d="M0,260 Q150,290 300,260 T600,260 T900,260 T1200,260 V300 H0 Z" fill="#0f172a" opacity="0.6"/>
-  <path d="M0,270 Q150,300 300,270 T600,270 T900,270 T1200,270 V300 H0 Z" fill="#1e293b" opacity="0.4"/>
+  <!-- Breakpoint markers along bottom -->
+  <g>
+    <line x1="155" y1="285" x2="155" y2="300" stroke="#64748b" stroke-width="1" opacity="0.6"/>
+    <line x1="305" y1="285" x2="305" y2="300" stroke="#64748b" stroke-width="1" opacity="0.6"/>
+    <line x1="530" y1="285" x2="530" y2="300" stroke="#a78bfa" stroke-width="1.5" opacity="0.8"/>
+    <line x1="755" y1="285" x2="755" y2="300" stroke="#a78bfa" stroke-width="1.5" opacity="0.8"/>
+    <line x1="980" y1="285" x2="980" y2="300" stroke="#64748b" stroke-width="1" opacity="0.6"/>
+  </g>
+
+  <!-- "320" "768" "1200" labels (breakpoint px markers) -->
+  <g fill="#64748b" font-family="monospace" font-size="10" opacity="0.5">
+    <text x="143" y="312" text-anchor="middle">320</text>
+    <text x="518" y="312" text-anchor="middle">768</text>
+    <text x="743" y="312" text-anchor="middle">1024</text>
+    <text x="968" y="312" text-anchor="middle">1440</text>
+  </g>
+
+  <!-- CSS code fragment overlay (left side) -->
+  <g fill="#94a3b8" font-family="monospace" font-size="11" opacity="0.25" filter="url(#codeGlow)">
+    <text x="1010" y="72" fill="#c084fc">display:</text>
+    <text x="1010" y="86" fill="#f8fafc">  grid;</text>
+    <text x="1010" y="100" fill="#c084fc">grid-template:</text>
+    <text x="1010" y="114" fill="#f8fafc">  repeat(12,</text>
+    <text x="1010" y="128" fill="#f8fafc">  minmax(0,1fr));</text>
+    <text x="1010" y="142" fill="#c084fc">gap:</text>
+    <text x="1010" y="156" fill="#f8fafc">  1.5rem;</text>
+    <text x="1010" y="170" fill="#c084fc">max-width:</text>
+    <text x="1010" y="184" fill="#f8fafc">  1200px;</text>
+    <text x="1010" y="198" fill="#c084fc">margin:</text>
+    <text x="1010" y="212" fill="#f8fafc">  0 auto;</text>
+  </g>
+
+  <!-- Corner bracket decorations -->
+  <g stroke="#22d3ee" stroke-width="1.5" opacity="0.3">
+    <path d="M40,30 L40,12 L52,12"/>
+    <path d="M1160,30 L1160,12 L1148,12"/>
+    <path d="M40,310 L40,328 L52,328"/>
+    <path d="M1160,310 L1160,328 L1148,328"/>
+  </g>
+
+  <!-- Bottom gradient fade -->
+  <rect y="280" width="1200" height="60" fill="url(#bgGrad)" opacity="0.8"/>
+  <path d="M0,310 Q150,330 300,310 T600,310 T900,310 T1200,310 V340 H0 Z" fill="#0b1120" opacity="0.7"/>
 </svg>
