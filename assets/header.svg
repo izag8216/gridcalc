@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- Grid lines (12 columns) -->
+  <g stroke="#334155" stroke-width="1">
+    <!-- Vertical column lines with gutters -->
+    <line x1="100" y1="60" x2="100" y2="240"/>
+    <line x1="185" y1="60" x2="185" y2="240"/>
+    <line x1="270" y1="60" x2="270" y2="240"/>
+    <line x1="355" y1="60" x2="355" y2="240"/>
+    <line x1="440" y1="60" x2="440" y2="240"/>
+    <line x1="525" y1="60" x2="525" y2="240"/>
+    <line x1="610" y1="60" x2="610" y2="240"/>
+    <line x1="695" y1="60" x2="695" y2="240"/>
+    <line x1="780" y1="60" x2="780" y2="240"/>
+    <line x1="865" y1="60" x2="865" y2="240"/>
+    <line x1="950" y1="60" x2="950" y2="240"/>
+    <line x1="1035" y1="60" x2="1035" y2="240"/>
+    <line x1="1120" y1="60" x2="1120" y2="240"/>
+
+    <!-- Horizontal frame -->
+    <line x1="100" y1="60" x2="1120" y2="60"/>
+    <line x1="100" y1="240" x2="1120" y2="240"/>
+  </g>
+
+  <!-- Highlighted cells spanning multiple columns -->
+  <!-- Cell 1: columns 2-3 -->
+  <rect x="189" y="64" width="77" height="172" rx="4" fill="url(#accent)" opacity="0.9"/>
+  <!-- Cell 2: columns 5-7 -->
+  <rect x="359" y="64" width="161" height="172" rx="4" fill="url(#accent2)" opacity="0.85"/>
+  <!-- Cell 3: columns 9-10 -->
+  <rect x="869" y="64" width="77" height="172" rx="4" fill="url(#accent)" opacity="0.7"/>
+
+  <!-- Breakpoint markers (small triangles at bottom) -->
+  <g fill="#94a3b8">
+    <polygon points="270,250 275,260 265,260"/>
+    <polygon points="525,250 530,260 520,260"/>
+    <polygon points="780,250 785,260 775,260"/>
+    <polygon points="1035,250 1040,260 1030,260"/>
+  </g>
+
+  <!-- Breakpoint labels as paths (no system font dependency) -->
+  <!-- Simplified dot patterns representing sm, md, lg, xl -->
+  <g fill="#64748b">
+    <circle cx="270" cy="272" r="3"/>
+    <circle cx="525" cy="272" r="3"/>
+    <circle cx="780" cy="272" r="3"/>
+    <circle cx="1035" cy="272" r="3"/>
+  </g>
+
+  <!-- Decorative bottom wave -->
+  <path d="M0,260 Q150,290 300,260 T600,260 T900,260 T1200,260 V300 H0 Z" fill="#0f172a" opacity="0.6"/>
+  <path d="M0,270 Q150,300 300,270 T600,270 T900,270 T1200,270 V300 H0 Z" fill="#1e293b" opacity="0.4"/>
+</svg>
